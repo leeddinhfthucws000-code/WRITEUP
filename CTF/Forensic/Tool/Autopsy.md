@@ -1,5 +1,4 @@
-# AUTOPSY DFIR ANALYSIS — PERSONAL STUDY NOTES
- 
+# AUTOPSY DFIR ANALYSIS 
 ---
  
 A technical writeup synthesizing what I learned after diving deep into Autopsy's internals: breaking down the directory tree, tracing the provenance of forensic artifacts, interpreting data viewers, and establishing a 6-step investigative workflow.
